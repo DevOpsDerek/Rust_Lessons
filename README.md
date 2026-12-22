@@ -1,5 +1,7 @@
 # Learn Rust
 
+[![CI](https://github.com/DevOpsDerek/Rust_Lessons/actions/workflows/ci.yml/badge.svg)](https://github.com/DevOpsDerek/Rust_Lessons/actions/workflows/ci.yml)
+
 This repository is a beginner-friendly Rust curriculum with 10 hands-on lessons. Each lesson is a small standalone Cargo project with three parts: a worked `main.rs`, guided `exercises.rs`, and complete `solutions.rs`.
 
 ## Prerequisites
@@ -77,3 +79,7 @@ command above; do not hand-merge generated content or silently prefer either
 side. Review the regenerated diff, including the README-only safe-output
 allowlist, before staging it. Cached imports use normal Git conflict handling,
 not a custom merge driver.
+
+## Licence
+
+[MIT](LICENSE). Use it, change it and share it.
