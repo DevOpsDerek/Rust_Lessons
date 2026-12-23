@@ -18,7 +18,7 @@ env:
 jobs:
   validate-github-automation:
     name: Validate GitHub automation
-    uses: DevOpsDerek/workflows/.github/workflows/validate-agentic-workflows.yml@dac4b81c298cb3ea6821ea312efa5375f42d5ccb
+    uses: DevOpsDerek/workflows/.github/workflows/validate-agentic-workflows.yml@7066eb0d4f430f28f0fe161462e73f8fd36234a7 # v1.1.0
     with:
       gh-aw-version: v0.89.21
       workflows-directory: .github/workflows
@@ -28,7 +28,7 @@ jobs:
   # ── Job 1: Formatting ────────────────────────────────────────────────────────
   format:
     name: Formatting (rustfmt)
-    uses: DevOpsDerek/workflows/.github/workflows/lint-rust.yml@30f86d7d8536364b0a31de4bc66214b39e8785bb
+    uses: DevOpsDerek/workflows/.github/workflows/lint-rust.yml@7066eb0d4f430f28f0fe161462e73f8fd36234a7 # v1.1.0
     with:
       rust-version: "1.75.0"
       working-directory: .
